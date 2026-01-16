@@ -1,0 +1,176 @@
+1994.ICEMELT data recovery status as of 2023-10-19
+==================================================
+
+This is a preliminary list of stations and time spans for which ICEMELT
+raw data has been recovered from Carnegie's archive of original field tapes.
+Data designated as 'raw' was found in original REFTEK recording format.
+Data designated as 'segy' was found converted to PASSCAL SEG-Y format.
+
+A preliminary attempt to convert this data to miniSEED did succeed for the
+majority of the raw data (not yet attempted for the segy data). For a handful
+of time spans the conversion software crashed, indicating that files are at
+least partially corrupted; it appears that in such cases not all, but the
+majority of contained data may still be recoverable with some extra work.
+
+All recorded time spans appear to contain continuos data recorded at high gain
+(RT72A gain setting: 32) at a sample rate of 10 Hz.
+In addition, at least some of the time spans also contain small amounts of
+triggered data recorded at 50 Hz in a combination of x1 and x32 gain settings.
+
+A big unknown at this point is still the overall clock quality: the majority
+of time spans appears to be okay, but some may require significant clock
+correction work.
+
+In addition to the data listed here, there may be still a little more recoverable
+from 12 tapes that have not been fully investigated yet: At first glance, these tapes
+appear to contain duplicates and temporary work files and such, but they may be
+worth a second, closer look.
+
+Time spans with REFTEK raw data
+-------------------------------
+
+raw/AKUD:
+1994297-1994322
+1994322-1995047
+1995047-1995139
+
+raw/ASBS:
+1995138-1995235
+1995235-1995306
+1996137-1996234
+1996234-1996282
+
+raw/ASKJ:
+1995235-1995350.to_Cecily
+1996200-1996269
+
+raw/BIRH:
+1995137-1995235
+1995236-1995305
+
+raw/BLOL:
+1995142-1995208
+1995156-1995335
+1995335-1996069
+1996078-1996121
+1996121-1996216
+1996227-1996280
+
+raw/BRE:
+1994036-1994066
+1994066-1994096
+1994096-1994129
+1994129-1994162
+1994162-1994199
+1994199-1994228
+1994228-1994271
+1994320-1995023
+1995023-1995094
+1995094-1995137
+1995137-1995229
+1995229-1995308
+1995308-1996025
+1996025-1996151
+1996152-1996205
+1996206-1996281.two_recordings
+
+raw/HNJO:
+1996022-1996127.actually_116
+1996127-1996219
+1996219-1996272
+
+raw/HOFF:
+1995135-1995197
+1995197-1995296
+
+raw/KAF:
+1994022-1994055
+1994055-1994088
+1994088-1994119
+1994120-1994154
+1994154-1994185
+1994186-1994211
+1994211-1994247
+1994247-1994293
+1994318-1995007
+1995007-1995063
+1995063-1995124
+1995124-1995222
+1995223-1995294
+1995295-1996020.read_error
+1996184-1996252
+1996253-1996284
+
+raw/KLU:
+1994010-1994047
+1994047-1994075
+1994076-1994109
+1994109-1994138
+1994138-1994171
+1994171-1994207
+1994207-1994233
+1994247-1994279
+1994279-1994343
+1994344-1995042
+1995042-1995099
+1995100-1995163.two_copies
+1995164-1995209
+1995226-1995289
+1995290-1995364
+1995365-1996065.gps_bad
+1996066-1996110.gps_bad
+1996216-1996271
+
+raw/LJOP:
+1996204-1996285
+
+raw/MDAL:
+1995241-1995340
+1996023-1996128
+1996128-1996220
+1996220-1996271
+
+raw/NYD:
+1994217-1994259.overlap
+1994257-1994313
+1994313-1995087
+1995087-1995187
+1995187-1995264
+1995264-1995295.or_033
+1996199-1996268
+
+raw/REYV:
+1995307-1995330
+1995330-1996050
+1996051-1996191
+1996191-1996226
+1996226-1996285
+
+raw/SKOT:
+1995140-1995185
+1995185-1995334
+1995334-1996068
+1996085-1996118
+1996118-1996140.actual_136.Menkes_50sps_data
+1996142-1996199.perhaps_incomplete
+1996199-1996281
+
+Time spans with PASSCAL SEG-Y data
+----------------------------------
+
+segy/BIRH:
+1995134-1995137
+
+segy/BRE:
+1994066-1994129
+
+segy/LJOP:
+1995237-1995245.and_some_301
+1995301-1995258.segy
+1995301-1995358.bad_disk
+1995301-1995358.recovered_data
+
+segy/REYV:
+1995244-1995285.incomplete
+1995285-1995300
+1995300-1995307

@@ -1,0 +1,17 @@
+iceroot   klu       65.7817 -21.5177    010              Kluka, Bjarnarfirdi,Strondum
+iceroot   bre       66.2896 -16.4253    010              Brekka, Melrakkaslettu
+iceroot   kaf       63.9465 -17.6862    050              Kalfafell, Fljotshverfi
+iceroot   aku       65.687  -18.107     025              Akureyri, DTM broadband
+iceroot   akud      65.6859 -18.0999    025              Akureyri, Digital DTM broadband
+iceroot   nyd       64.7345 -18.0688    800              Nyidalur
+iceroot   birh      65.0073 -14.6189    150              Birkihlid
+iceroot   skot      65.3412 -17.2467    405              Svartarkot
+iceroot   hoff      64.3967 -15.3404    050              Hoffell
+iceroot   blol      65.2310 -19.7178    490              Blondulon
+iceroot   asbs      65.7047 -14.9171    030              Asbrandsstadir
+iceroot   reyv      64.1271 -21.9040    050              Reykjavík 
+iceroot   hrau      66.1186 -20.0987    000
+iceroot   mdal      66.1237 -23.2609    030              Middalur
+iceroot   hnjo      65.5626 -24.1531    015              Hnjotur
+iceroot   askj      64.9844 -16.6754    720              Askja
+iceroot   ljop      64.0249 -19.0201    580              Ljotipollur
