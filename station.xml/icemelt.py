@@ -219,6 +219,7 @@ blol = fix_dates(Station(
     termination_date=network_end,
     site=Site(name="Blondulon")))
 append_sts2_10hz_hi_channels(blol, "29415", "660")
+append_sts2_50hz_hi_channels(blol, "29415", "660")
 append_station(net, blol)
 
 # XV.BRE
@@ -351,6 +352,7 @@ skot = fix_dates(Station(
     termination_date=network_end,
     site=Site(name="Svartarkot")))
 append_sts2_10hz_hi_channels(skot, "19029", "173")
+append_sts2_50hz_hi_channels(skot, "19029", "173")
 append_station(net, skot)
 
 # Finish up ObsPy inventory data structure
